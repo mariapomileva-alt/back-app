@@ -230,6 +230,19 @@
         "owner": true,
         "product_editor": false
       }
+    },
+    {
+      "id": "BG17",
+      "publish_at": "2026-11-19T15:00:00+02:00",
+      "slug": "panic-attack-at-work",
+      "title": "Panic Attack at Work: A Quiet Plan for the Next Few Minutes",
+      "source_path": "content/back_guides/staged/panic-attack-at-work/index.html",
+      "source_sha256": "02b5c1231c598a07bdfa07faf6fcd905b63a2229a1320b2d91b15cca7d5c13f1",
+      "status": "approved",
+      "approvals": {
+        "owner": true,
+        "product_editor": false
+      }
     }
   ]
 }
