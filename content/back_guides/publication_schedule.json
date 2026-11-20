@@ -243,6 +243,19 @@
         "owner": true,
         "product_editor": false
       }
+    },
+    {
+      "id": "BG18",
+      "publish_at": "2026-11-20T15:00:00+02:00",
+      "slug": "afraid-of-another-panic-attack",
+      "title": "Afraid of Another Panic Attack? A Gentle Way to Approach the Day",
+      "source_path": "content/back_guides/staged/afraid-of-another-panic-attack/index.html",
+      "source_sha256": "8841a22d39189dc5b89fe4798f289e1af25f9213c3f3055812fccabd44d7d47c",
+      "status": "approved",
+      "approvals": {
+        "owner": true,
+        "product_editor": false
+      }
     }
   ]
 }
