@@ -282,6 +282,19 @@
         "owner": true,
         "product_editor": false
       }
+    },
+    {
+      "id": "BG21",
+      "publish_at": "2026-12-02T15:00:00+02:00",
+      "slug": "first-panic-attack-what-to-do",
+      "title": "First Panic Attack: What to Do and When to Get Help",
+      "source_path": "content/back_guides/staged/first-panic-attack-what-to-do/index.html",
+      "source_sha256": "62a92e0b6f389e28ceb819c7a3d8b11a656436de52ad95e3ded1806f6eed7bd6",
+      "status": "approved",
+      "approvals": {
+        "owner": true,
+        "product_editor": false
+      }
     }
   ]
 }
