@@ -308,6 +308,19 @@
         "owner": true,
         "product_editor": false
       }
+    },
+    {
+      "id": "BG23",
+      "publish_at": "2026-12-07T15:00:00+02:00",
+      "slug": "dizziness-and-anxiety",
+      "title": "Dizziness and Anxiety: What to Do and When to Get Help",
+      "source_path": "content/back_guides/staged/dizziness-and-anxiety/index.html",
+      "source_sha256": "67ed37494ee4a7b60ed9c88d6603177618db6fa7190c42d6f46f38f51ea89422",
+      "status": "approved",
+      "approvals": {
+        "owner": true,
+        "product_editor": false
+      }
     }
   ]
 }
