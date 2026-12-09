@@ -321,6 +321,19 @@
         "owner": true,
         "product_editor": false
       }
+    },
+    {
+      "id": "BG24",
+      "publish_at": "2026-12-09T15:00:00+02:00",
+      "slug": "worrying-about-your-health",
+      "title": "Worrying About Your Health: When Checking Becomes Exhausting",
+      "source_path": "content/back_guides/staged/worrying-about-your-health/index.html",
+      "source_sha256": "744b5ef425dc21b693402f4da1f89d780100ae45c02ce6886945cd0e90b8832e",
+      "status": "approved",
+      "approvals": {
+        "owner": true,
+        "product_editor": false
+      }
     }
   ]
 }
